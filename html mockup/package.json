@@ -3,7 +3,7 @@
   "version": "1.1.2",
   "description": "Bootstrap 4 Web App UI Kit with AngularJS",
   "scripts": {
-    "start": "node node_modules/http-server/bin/http-server -o"
+    "start": "node init && node node_modules/http-server/bin/http-server -o"
   },
   "keywords": [],
   "repository": "https://gitlab.com/Heyflat/flatkit.git",
