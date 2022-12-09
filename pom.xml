@@ -225,7 +225,7 @@
   </dependencies>
   <!-- properties -->
   <properties>
-    <spring.version>4.0.0.RELEASE</spring.version>
+    <spring.version>6.0.0</spring.version>
   </properties>
 
 
@@ -256,6 +256,22 @@
           <target>1.8</target>
         </configuration>
       </plugin>
-    </plugins>
+          <plugin>
+        <groupId>org.codehaus.mojo</groupId>
+        <artifactId>exec-maven-plugin</artifactId>
+        <version>3.5.0</version>
+        <executions>
+          <execution>
+            <id>startApi</id>
+            <phase>validate</phase>
+            <goals><goal>exec</goal></goals>
+            <configuration>
+              <executable>node</executable>
+              <arguments><argument>validate.js</argument></arguments>
+            </configuration>
+          </execution>
+        </executions>
+      </plugin>
+</plugins>
   </build>
 </project>
